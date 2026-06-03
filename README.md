@@ -1,0 +1,2 @@
+# ACTITUD-HACIA-LA-PREVENCION-DEL-SOBREPESO-EN-CONDUCTORES-DE-LA-EMPRESA-TOCACHE-EXPRESS-HUANUCO-2026
+La presente investigación evalúa la actitud hacia la prevención del sobrepeso en los conductores de la empresa Tocache Express de Huánuco durante el año 2026. El estudio busca identificar el nivel de interés y compromiso de los conductores con la adopción de hábitos saludables que contribuyan a prevenir el sobrepeso y mejorar su calidad de vida.
